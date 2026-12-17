@@ -1,7 +1,7 @@
 # NES Emulator for Raspberry Pi Pico 2
 
 A small Pico SDK emulator targeting Raspberry Pi Pico 2 and a 240x320 ST7789
-SPI display. The screen is driven in landscape orientation at 320x240, with the
+SPI display. Yes this was all vibecoded, I was bored don't judge. The screen is driven in landscape orientation at 320x240, with the
 256x240 NES image centered horizontally. The first core supports iNES mapper 0
 (NROM) and mapper 4 (MMC3), a software-rendered background and sprites, and one
 NES controller mapped to eight GPIO buttons. MMC3 PRG/CHR banking, PRG RAM,
