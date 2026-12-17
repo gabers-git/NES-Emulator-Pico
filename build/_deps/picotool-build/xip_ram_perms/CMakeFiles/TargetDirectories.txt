@@ -1,0 +1,2 @@
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/xip_ram_perms/CMakeFiles/edit_cache.dir
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/xip_ram_perms/CMakeFiles/rebuild_cache.dir

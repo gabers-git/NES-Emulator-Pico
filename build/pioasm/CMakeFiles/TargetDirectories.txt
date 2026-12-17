@@ -1,0 +1,7 @@
+/home/gabe/Projects/NES Emulator Pico/build/pioasm/CMakeFiles/pioasm.dir
+/home/gabe/Projects/NES Emulator Pico/build/pioasm/CMakeFiles/edit_cache.dir
+/home/gabe/Projects/NES Emulator Pico/build/pioasm/CMakeFiles/rebuild_cache.dir
+/home/gabe/Projects/NES Emulator Pico/build/pioasm/CMakeFiles/list_install_components.dir
+/home/gabe/Projects/NES Emulator Pico/build/pioasm/CMakeFiles/install.dir
+/home/gabe/Projects/NES Emulator Pico/build/pioasm/CMakeFiles/install/local.dir
+/home/gabe/Projects/NES Emulator Pico/build/pioasm/CMakeFiles/install/strip.dir

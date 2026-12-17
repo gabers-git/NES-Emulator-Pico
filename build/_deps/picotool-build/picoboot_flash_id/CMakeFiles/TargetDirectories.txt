@@ -1,0 +1,2 @@
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/CMakeFiles/edit_cache.dir
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/CMakeFiles/rebuild_cache.dir

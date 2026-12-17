@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/otp_header_parser/cmake_install.cmake",
+		"/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/lib/nlohmann_json/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

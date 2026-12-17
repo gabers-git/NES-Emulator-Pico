@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/xip_ram_perms/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

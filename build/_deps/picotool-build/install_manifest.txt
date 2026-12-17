@@ -1,0 +1,7 @@
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool/picotool
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool/picotoolTargets.cmake
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool/picotoolTargets-release.cmake
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool/picotoolConfig.cmake
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool/picotoolConfigVersion.cmake
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool/enc_bootloader.elf
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool/enc_bootloader_mbedtls.elf

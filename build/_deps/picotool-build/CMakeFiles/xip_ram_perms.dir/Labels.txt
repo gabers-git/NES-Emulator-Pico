@@ -1,0 +1,13 @@
+# Target labels
+ xip_ram_perms
+# Source files and their labels
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/xip_ram_perms
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/xip_ram_perms.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/xip_ram_perms-complete.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/xip_ram_perms/src/xip_ram_perms-stamp/xip_ram_perms-build.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/xip_ram_perms/src/xip_ram_perms-stamp/xip_ram_perms-configure.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/xip_ram_perms/src/xip_ram_perms-stamp/xip_ram_perms-download.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/xip_ram_perms/src/xip_ram_perms-stamp/xip_ram_perms-install.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/xip_ram_perms/src/xip_ram_perms-stamp/xip_ram_perms-mkdir.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/xip_ram_perms/src/xip_ram_perms-stamp/xip_ram_perms-patch.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/xip_ram_perms/src/xip_ram_perms-stamp/xip_ram_perms-update.rule

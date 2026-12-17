@@ -1,0 +1,13 @@
+# Target labels
+ flash_id
+# Source files and their labels
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/flash_id
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/flash_id.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/flash_id-complete.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/src/flash_id-stamp/flash_id-build.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/src/flash_id-stamp/flash_id-configure.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/src/flash_id-stamp/flash_id-download.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/src/flash_id-stamp/flash_id-install.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/src/flash_id-stamp/flash_id-mkdir.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/src/flash_id-stamp/flash_id-patch.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/src/flash_id-stamp/flash_id-update.rule

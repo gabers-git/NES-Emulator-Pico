@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/gabe/Projects/NES Emulator Pico/build/pioasm/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

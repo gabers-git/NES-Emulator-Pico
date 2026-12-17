@@ -1,0 +1,13 @@
+# Target labels
+ enc_bootloader
+# Source files and their labels
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/enc_bootloader
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/enc_bootloader.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/enc_bootloader-complete.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-build.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-configure.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-download.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-install.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-mkdir.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-patch.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/enc_bootloader/src/enc_bootloader-stamp/enc_bootloader-update.rule

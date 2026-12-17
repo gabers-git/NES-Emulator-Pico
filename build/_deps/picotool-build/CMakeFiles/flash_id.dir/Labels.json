@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/flash_id"
+		},
+		{
+			"file" : "/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/flash_id.rule"
+		},
+		{
+			"file" : "/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/flash_id-complete.rule"
+		},
+		{
+			"file" : "/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/src/flash_id-stamp/flash_id-build.rule"
+		},
+		{
+			"file" : "/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/src/flash_id-stamp/flash_id-configure.rule"
+		},
+		{
+			"file" : "/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/src/flash_id-stamp/flash_id-download.rule"
+		},
+		{
+			"file" : "/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/src/flash_id-stamp/flash_id-install.rule"
+		},
+		{
+			"file" : "/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/src/flash_id-stamp/flash_id-mkdir.rule"
+		},
+		{
+			"file" : "/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/src/flash_id-stamp/flash_id-patch.rule"
+		},
+		{
+			"file" : "/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/picoboot_flash_id/src/flash_id-stamp/flash_id-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"flash_id"
+		],
+		"name" : "flash_id"
+	}
+}

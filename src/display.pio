@@ -1,0 +1,10 @@
+.pio_version 0
+
+.program st7789_rgb565
+.side_set 1
+
+.wrap_target
+pixel_loop:
+    out pins, 1 side 0
+    jmp !osre pixel_loop side 1
+.wrap

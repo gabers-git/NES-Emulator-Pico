@@ -1,0 +1,24 @@
+#pragma once
+
+#include "hardware/spi.h"
+
+#define NES_TFT_SPI spi0
+#define NES_TFT_SCK_PIN 18
+#define NES_TFT_MOSI_PIN 19
+#define NES_TFT_CS_PIN 17
+#define NES_TFT_DC_PIN 16
+#define NES_TFT_RESET_PIN 20
+#define NES_TFT_SPI_HZ 60000000
+#define NES_TFT_PIO_PIXEL_HZ 62400000
+#define NES_TFT_X_OFFSET 0
+#define NES_TFT_Y_OFFSET 0
+#define NES_TFT_BGR 0
+
+#define NES_BUTTON_A_PIN 2
+#define NES_BUTTON_B_PIN 3
+#define NES_BUTTON_SELECT_PIN 4
+#define NES_BUTTON_START_PIN 5
+#define NES_BUTTON_UP_PIN 6
+#define NES_BUTTON_DOWN_PIN 7
+#define NES_BUTTON_LEFT_PIN 8
+#define NES_BUTTON_RIGHT_PIN 9

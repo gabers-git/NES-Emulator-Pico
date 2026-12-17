@@ -1,0 +1,13 @@
+# Target labels
+ otp_header_parser
+# Source files and their labels
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/otp_header_parser
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/otp_header_parser.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/CMakeFiles/otp_header_parser-complete.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/otp_header_parser/src/otp_header_parser-stamp/otp_header_parser-build.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/otp_header_parser/src/otp_header_parser-stamp/otp_header_parser-configure.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/otp_header_parser/src/otp_header_parser-stamp/otp_header_parser-download.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/otp_header_parser/src/otp_header_parser-stamp/otp_header_parser-install.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/otp_header_parser/src/otp_header_parser-stamp/otp_header_parser-mkdir.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/otp_header_parser/src/otp_header_parser-stamp/otp_header_parser-patch.rule
+/home/gabe/Projects/NES Emulator Pico/build/_deps/picotool-build/otp_header_parser/src/otp_header_parser-stamp/otp_header_parser-update.rule

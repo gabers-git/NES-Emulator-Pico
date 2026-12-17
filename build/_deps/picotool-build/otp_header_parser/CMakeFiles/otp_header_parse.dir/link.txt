@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/otp_header_parse.dir/link.d CMakeFiles/otp_header_parse.dir/otp_header_parse.cpp.o -o otp_header_parse
